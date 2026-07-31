@@ -11,7 +11,7 @@ dependencies = [
     "charset-normalizer>=3.4.2,<4.0.0",
     "cryptography>=45.0.4,<46.0.0",
     "numpy>=2.2.6,<3.0.0",
-    "pdfminer.six>=20250506,<2026.0.0",
+    "pdfminer.six>=20250506",
     "pillow>=11.2.1,<12.0.0",
     "pycparser>=2.22,<3.0.0",
 ]

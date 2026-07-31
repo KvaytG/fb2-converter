@@ -10,7 +10,9 @@ dist/
 .idea/
 
 # Virtual environment
+.venv/
 venv/
 
 # Tests
 tests/
+test/
